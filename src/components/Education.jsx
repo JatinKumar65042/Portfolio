@@ -56,7 +56,7 @@ const Education = () => {
                             color: 'var(--accent-secondary)'
                         }}>
                             <Calendar size={16} />
-                            <span>2021 - 2025</span>
+                            <span>2022 - 2026</span>
                         </div>
                     </div>
 

@@ -52,7 +52,7 @@ const Hero = () => {
                         color: 'var(--text-secondary)',
                         fontWeight: 400
                     }}>
-                        Civil Engineer & <span style={{ color: 'var(--text-primary)' }}>Full Stack Developer</span>
+                        Software Engineer & <span style={{ color: 'var(--text-primary)' }}>Full Stack Developer</span>
                     </h2>
                 </motion.div>
 
@@ -67,8 +67,7 @@ const Hero = () => {
                         lineHeight: 1.6
                     }}
                 >
-                    Passionate developer from IIT (BHU) Varanasi with a strong foundation in Civil Engineering and a love for coding.
-                    Specializing in building scalable web applications and solving complex problems with Data Structures and Algorithms.
+                    Passionate developer from IIT (BHU) Varanasi. Specializing in building scalable web applications and solving complex problems with Data Structures and Algorithms.
                 </motion.p>
 
                 <motion.div
